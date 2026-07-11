@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="صالون الليبي بإدارة إسلام الليبي - تجربة حلاقة وعناية رجالية فاخرة وعصرية. احجز موعدك الآن بسهولة أونلاين.">
+    <meta name="keywords" content="حلاق, صالون حلاقة, صالون الليبي, إسلام الليبي, حلاقة رجالي, حجز موعد حلاقة">
+    <meta name="author" content="إسلام الليبي">
+    <title>صالون الليبي | إسلام الليبي - فن الحلاقة والعناية بالرجل</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="gold-text">الليبي</span> <span class="thin-text">BARBER</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">الرئيسية</a>
+                <a href="#services" class="nav-link">الخدمات</a>
+                <a href="#booking" class="nav-link">احجز موعداً</a>
+                <a href="#gallery" class="nav-link">أعمالنا</a>
+                <a href="#my-appointments" class="nav-link">حجوزاتي</a>
+                <a href="#contact" class="nav-link">اتصل بنا</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-gold btn-sm">حجز سريع</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="افتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-gold">مرحباً بك في صالون الليبي</div>
+                <h1 class="hero-title">فن الحلاقة الرجالية <br>بلمسة <span class="gold-text-gradient">إسلام الليبي</span></h1>
+                <p class="hero-subtitle">نحن لا نقدم مجرد قص شعر، بل نصنع مظهراً يعبر عن شخصيتك. دقة، فخامة، ورعاية متكاملة للرجل العصري في أجواء راقية تليق بك.</p>
+                <div class="hero-btns">
+                    <a href="#booking" class="btn btn-gold btn-lg">احجز موعدك الآن <i class="fa-solid fa-calendar-check icon-right"></i></a>
+                    <a href="#services" class="btn btn-outline btn-lg">استعرض الخدمات</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feat-item">
+                        <i class="fa-solid fa-award gold-text"></i>
+                        <span>حلاقة احترافية</span>
+                    </div>
+                    <div class="feat-item">
+                        <i class="fa-solid fa-chair gold-text"></i>
+                        <span>أجواء فاخرة ومريحة</span>
+                    </div>
+                    <div class="feat-item">
+                        <i class="fa-solid fa-spray-can-sparkles gold-text"></i>
+                        <span>منتجات عالمية</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-img-bg"></div>
+                <img src="images/barber_hero.png" alt="صالون حلاقة الليبي" class="hero-img" id="hero-main-img">
+                <div class="hero-card hero-floating-card">
+                    <i class="fa-solid fa-star gold-text"></i>
+                    <div>
+                        <h4>إسلام الليبي</h4>
+                        <p>مصفف شعر محترف</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="10">10+</h3>
+                <p class="stat-text">سنوات الخبرة</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="8000">8K+</h3>
+                <p class="stat-text">عميل سعيد</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="5">5</h3>
+                <p class="stat-text">مصففي شعر خبراء</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="100">100%</h3>
+                <p class="stat-text">رضا العملاء</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">باقاتنا وخدماتنا</span>
+                <h2 class="section-title">قائمة الخدمات والأسعار</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">اختر من بين مجموعة واسعة من الخدمات الفاخرة التي نقدمها للعناية بشعرك، لحيتك وبشرتك.</p>
+            </div>
+            
+            <div class="services-tabs">
+                <button class="tab-btn active" data-tab="all">كل الخدمات</button>
+                <button class="tab-btn" data-tab="hair">الشعر واللحية</button>
+                <button class="tab-btn" data-tab="care">العناية بالبشرة</button>
+                <button class="tab-btn" data-tab="packages">الباقات والعروس</button>
+            </div>
+
+            <div class="services-grid" id="services-container">
+                <!-- Services will be dynamically injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">حجز فوري</span>
+                <h2 class="section-title">احجز جلستك القادمة</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">أكمل الخطوات البسيطة أدناه لتأكيد موعدك مع إسلام الليبي في غضون ثوانٍ.</p>
+            </div>
+
+            <div class="booking-wrapper">
+                <!-- Booking Steps & Progress -->
+                <div class="booking-steps-nav">
+                    <div class="step-nav-item active" data-step="1">
+                        <span class="step-num">١</span>
+                        <span class="step-label">الخدمات</span>
+                    </div>
+                    <div class="step-nav-item" data-step="2">
+                        <span class="step-num">٢</span>
+                        <span class="step-label">التاريخ والوقت</span>
+                    </div>
+                    <div class="step-nav-item" data-step="3">
+                        <span class="step-num">٣</span>
+                        <span class="step-label">بياناتك</span>
+                    </div>
+                </div>
+
+                <div class="booking-form-card">
+                    <!-- Step 1: Services Selection Summary -->
+                    <div class="booking-step-content active" id="booking-step-1">
+                        <h3 class="step-title">اختر الخدمات التي ترغب بها:</h3>
+                        <div class="booking-services-list" id="booking-services-picker">
+                            <!-- Populated by JS -->
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-gold btn-next" id="to-step-2" disabled>
+                                المتابعة لاختيار الموعد <i class="fa-solid fa-arrow-left icon-left"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Calendar & Time Slots -->
+                    <div class="booking-step-content" id="booking-step-2">
+                        <h3 class="step-title">اختر التاريخ والوقت المناسبين:</h3>
+                        <div class="date-time-picker-grid">
+                            <!-- Calendar container -->
+                            <div class="calendar-container">
+                                <div class="calendar-header">
+                                    <button type="button" class="cal-btn" id="prev-month"><i class="fa-solid fa-chevron-right"></i></button>
+                                    <h4 id="calendar-month-year">يوليو 2026</h4>
+                                    <button type="button" class="cal-btn" id="next-month"><i class="fa-solid fa-chevron-left"></i></button>
+                                </div>
+                                <div class="calendar-weekdays">
+                                    <div>ح</div>
+                                    <div>ن</div>
+                                    <div>ث</div>
+                                    <div>ر</div>
+                                    <div>خ</div>
+                                    <div>ج</div>
+                                    <div>س</div>
+                                </div>
+                                <div class="calendar-days" id="calendar-days-grid">
+                                    <!-- Days injected dynamically -->
+                                </div>
+                            </div>
+
+                            <!-- Time Slots Container -->
+                            <div class="time-slots-container">
+                                <h4>الأوقات المتاحة ليوم <span id="selected-date-display" class="gold-text">الرجاء اختيار يوم</span></h4>
+                                <div class="time-slots-grid" id="time-slots-picker">
+                                    <p class="select-day-prompt">الرجاء اختيار تاريخ من التقويم لعرض الأوقات المتاحة</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-outline btn-prev" id="back-to-1">
+                                <i class="fa-solid fa-arrow-right icon-right"></i> رجوع للخدمات
+                            </button>
+                            <button type="button" class="btn btn-gold btn-next" id="to-step-3" disabled>
+                                المتابعة لبيانات العميل <i class="fa-solid fa-arrow-left icon-left"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Customer Information -->
+                    <div class="booking-step-content" id="booking-step-3">
+                        <h3 class="step-title">أدخل بياناتك الشخصية لإتمام الحجز:</h3>
+                        <form id="appointment-form" class="appointment-form">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="client-name">الاسم بالكامل <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user input-icon"></i>
+                                        <input type="text" id="client-name" placeholder="أدخل اسمك الكريم" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-phone">رقم الهاتف <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-phone input-icon"></i>
+                                        <input type="tel" id="client-phone" placeholder="مثال: 01012345678" required>
+                                    </div>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="client-notes">ملاحظات إضافية (اختياري)</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-comment-dots input-icon-textarea"></i>
+                                        <textarea id="client-notes" placeholder="أي تفاصيل ترغب في إعلام إسلام الليبي بها..." rows="3"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="step-actions">
+                                <button type="button" class="btn btn-outline btn-prev" id="back-to-2">
+                                    <i class="fa-solid fa-arrow-right icon-right"></i> رجوع للوقت
+                                </button>
+                                <button type="submit" class="btn btn-gold" id="btn-submit-booking">
+                                    تأكيد الحجز النهائي <i class="fa-solid fa-circle-check icon-left"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Booking Summary Sidecard -->
+                <div class="booking-summary-sidebar">
+                    <div class="summary-card">
+                        <h3 class="summary-title">ملخص الحجز</h3>
+                        <div class="summary-divider"></div>
+                        
+                        <div class="summary-section">
+                            <h4>الخدمات المختارة</h4>
+                            <ul class="summary-services-list" id="summary-services">
+                                <li class="empty-list-message">لم يتم اختيار أي خدمة بعد.</li>
+                            </ul>
+                        </div>
+
+                        <div class="summary-section" id="summary-datetime-section" style="display: none;">
+                            <h4>الموعد المحدد</h4>
+                            <div class="summary-date-time">
+                                <i class="fa-regular fa-calendar-days gold-text"></i>
+                                <span id="summary-date-text">اليوم، 11 يوليو 2026</span>
+                            </div>
+                            <div class="summary-date-time">
+                                <i class="fa-regular fa-clock gold-text"></i>
+                                <span id="summary-time-text">04:30 مساءً</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+                        
+                        <div class="summary-totals">
+                            <div class="total-row">
+                                <span>الوقت الإجمالي المتوقع:</span>
+                                <span id="summary-total-duration" class="gold-text">0 دقيقة</span>
+                            </div>
+                            <div class="total-row total-price-row">
+                                <span>السعر الإجمالي:</span>
+                                <span id="summary-total-price" class="price-val">0 ج.م</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Success Modal (Ticket style) -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="ticket-modal">
+            <div class="ticket-top-badge">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="ticket-body">
+                <h2>تم الحجز بنجاح!</h2>
+                <p class="ticket-subtitle">يسعدنا استقبالك في صالون الليبي مع إسلام الليبي.</p>
+                <div class="ticket-divider"></div>
+                
+                <div class="ticket-details">
+                    <div class="ticket-detail-row">
+                        <span class="detail-label">رقم الحجز:</span>
+                        <span class="detail-value" id="ticket-id">#LYB-29384</span>
+                    </div>
+                    <div class="ticket-detail-row">
+                        <span class="detail-label">الاسم:</span>
+                        <span class="detail-value" id="ticket-client-name">أحمد محمد</span>
+                    </div>
+                    <div class="ticket-detail-row">
+                        <span class="detail-label">الموعد:</span>
+                        <span class="detail-value" id="ticket-datetime">12 يوليو 2026 الساعة 05:00 م</span>
+                    </div>
+                    <div class="ticket-detail-row">
+                        <span class="detail-label">الخدمات:</span>
+                        <span class="detail-value" id="ticket-services">قص شعر + دقن</span>
+                    </div>
+                    <div class="ticket-detail-row">
+                        <span class="detail-label">السعر الإجمالي:</span>
+                        <span class="detail-value gold-text" id="ticket-price">250 ج.م</span>
+                    </div>
+                </div>
+                
+                <div class="ticket-divider"></div>
+                <p class="ticket-note"><i class="fa-solid fa-circle-info"></i> يرجى الحضور قبل الموعد بـ 5 دقائق لتجنب التأخير.</p>
+                
+                <div class="ticket-actions">
+                    <button class="btn btn-gold btn-block" id="btn-close-success">إغلاق وتفاصيل حجوزاتي</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- My Appointments / Dashboard Section -->
+    <section id="my-appointments" class="dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">إدارة المواعيد</span>
+                <h2 class="section-title">حجوزاتي السابقة والمقبلة</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">تابع مواعيدك التي قمت بحجزها، أو قم بإلغائها إذا دعت الحاجة بكل سهولة.</p>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-header">
+                    <h3>قائمة الحجوزات المسجلة في جهازك</h3>
+                    <button class="btn btn-outline btn-sm" id="btn-clear-history">مسح السجل بالكامل</button>
+                </div>
+                <div class="appointments-table-container">
+                    <table class="appointments-table">
+                        <thead>
+                            <tr>
+                                <th>رقم الحجز</th>
+                                <th>الخدمات</th>
+                                <th>التاريخ والوقت</th>
+                                <th>السعر الإجمالي</th>
+                                <th>الحالة</th>
+                                <th>إجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="appointments-tbody">
+                            <!-- Loaded from localStorage -->
+                            <tr>
+                                <td colspan="6" class="no-appointments">
+                                    <i class="fa-regular fa-calendar-xmark" style="font-size: 3rem; margin-bottom: 1rem; color: var(--text-muted);"></i>
+                                    <p>لا توجد حجوزات مسجلة حالياً. قم بحجز موعدك الأول الآن!</p>
+                                    <a href="#booking" class="btn btn-gold btn-sm" style="margin-top: 1rem; display: inline-block;">احجز موعد الآن</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Portfolio Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ألبوم الصور</span>
+                <h2 class="section-title">معرض أعمال إسلام الليبي</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">شاهد أحدث القصات وتصفيفات الشعر والعناية الاحترافية التي قمنا بها لعملائنا المميزين.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery_1.png" alt="قصة شعر عصرية">
+                    <div class="gallery-overlay">
+                        <h4>تدريج شعر عصري (Fade)</h4>
+                        <p>بلمسة إسلام الليبي الاحترافية</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery_2.png" alt="تحديد اللحية">
+                    <div class="gallery-overlay">
+                        <h4>تشذيب ورسم لحية بالشفره</h4>
+                        <p>تحديد دقيق وتغذية للبشرة</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery_3.png" alt="جلسة عناية بالبشرة">
+                    <div class="gallery-overlay">
+                        <h4>جلسة بخار وماسك طمي فاخر</h4>
+                        <p>تنظيف عميق ونضارة تدوم</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery_4.png" alt="تصفيف شعر عريس">
+                    <div class="gallery-overlay">
+                        <h4>باقة العريس المميزة</h4>
+                        <p>أناقة لا تنسى في ليلة العمر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">تقييمات عملائنا</span>
+                <h2 class="section-title">ماذا يقولون عن صالون الليبي؟</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testi-card">
+                    <div class="testi-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"بصراحة أفضل تجربة حلاقة في المنطقة. إسلام الليبي شخص محترف جداً ويهتم بالتفاصيل الدقيقة، والجو العام للصالون مريح للغاية."</p>
+                    <div class="testi-author">
+                        <h4>محمد محمود</h4>
+                        <span>عميل دائم</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"خدمة الـ VIP وباقة الحلاقة والعناية بالبشرة تفوق الوصف. نظام الحجز أونلاين سهل الحجز وسريع ومريح جداً، وداعاً للانتظار الطويل."</p>
+                    <div class="testi-author">
+                        <h4>كريم عبد العزيز</h4>
+                        <span>عميل VIP</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">"أتعامل مع إسلام منذ سنوات، يده خفيفة جداً ويعرف تماماً ما يناسب وجهي. صالون الليبي هو وجهتي الأساسية دائماً."</p>
+                    <div class="testi-author">
+                        <h4>مصطفى علي</h4>
+                        <span>عميل دائم</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location / Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info-card">
+                <span class="section-tag">معلومات الاتصال</span>
+                <h2>تفضل بزيارتنا أو اتصل بنا</h2>
+                <p>يسعدنا خدمتك وتلبية احتياجاتك، تواصل معنا لأي استفسار أو لترتيب باقة زفاف خاصة.</p>
+                
+                <div class="info-items">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>الشارع الرئيسي، وسط المدينة، القاهرة، مصر</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>رقم الهاتف للاتصال المباشر</h4>
+                            <p><a href="tel:+201002345678" class="contact-link">+20 100 234 5678</a></p>
+                            <p><a href="tel:+201201234567" class="contact-link">+20 120 123 4567</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4>ساعات العمل</h4>
+                            <p>يومياً من الساعة 12:00 ظهراً وحتى 12:00 منتصف الليل</p>
+                            <p class="gold-text">الجمعة: من 1:00 ظهراً وحتى 12:00 منتصف الليل</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="انستجرام"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="map-card">
+                <!-- Google Maps Mock or Embed -->
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13812.399587424164!2d31.2357257!3d30.0444196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840d51f28b46d%3A0x6b774dfd38a0f9b6!2sDowntown%20Cairo%2C%20Cairo%20Governorate!5e0!3m2!1sen!2seg!4v1689100000000!5m2!1sen!2seg" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 صالون حلاقة الليبي. جميع الحقوق محفوظة. تم التطوير لصالح إسلام الليبي.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
